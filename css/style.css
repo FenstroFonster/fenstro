@@ -368,10 +368,12 @@ button{font:inherit;color:inherit}
 .is-jul .jul-only{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--glas-d);margin-bottom:2px}
 .sponsor{display:flex;align-items:center;gap:16px;margin-top:26px;padding:14px 18px;border:1px solid var(--linje);border-radius:14px;background:var(--is);text-decoration:none;color:var(--ink);max-width:440px;transition:border-color .2s}
 .sponsor:hover{border-color:var(--glas)}
-.sponsor__ikon{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--vit);color:var(--glas-d)}
+.sponsor__logo{flex:none;display:grid;place-items:center;width:72px;height:72px;border-radius:12px;background:var(--vit)}
+.sponsor__logo img{height:52px;width:auto}
 .sponsor__txt{display:grid;gap:2px;line-height:1.3}
 .sponsor__txt small{color:var(--skiffer);font-size:13px}
 .sponsor__txt b{font-size:16px}
 .sponsor__pil{margin-left:auto;color:var(--glas-d);transition:transform .2s}
 .sponsor:hover .sponsor__pil{transform:translateX(3px)}
-.foot__sponsor{margin-top:32px;color:var(--frost)}
+.foot__sponsor{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:32px;color:var(--frost)}
+.foot .foot__sponsor img{height:28px;width:auto;margin:0;display:block}
