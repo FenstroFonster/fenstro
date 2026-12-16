@@ -284,7 +284,7 @@ def sida(o):
 <footer class="foot">
   <div class="wrap">Fenstro Handelsbolag, org.nr 969805-0235, Vellinge. <a href="integritet.html">Integritet och cookies</a>. © 2026<br>Arbetskläder sponsrade av <a href="https://www.abacussportswear.com/" target="_blank" rel="sponsored noopener">Abacus Sportswear</a>.</div>
 </footer>
-<script src="js/cookies.js?v=1" defer></script>
+<script src="js/cookies.js?v=2" defer></script>
 </body>
 </html>
 '''
