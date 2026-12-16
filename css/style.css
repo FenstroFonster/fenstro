@@ -382,3 +382,11 @@ button{font:inherit;color:inherit}
 .kvar{display:none}
 .is-jul .kvar{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:8px 16px;border-radius:999px;background:#ff6b5b24;color:var(--vit);font-weight:700;font-size:14px}
 .is-jul .shot__card .jul-only{color:#d64535}
+.is-jul .jul-bar{gap:14px;padding:14px var(--pad);background:#e5484d;font-size:17px;font-weight:600}
+.is-jul .jul-bar strong{font-weight:800}
+.jul-bar .puls{width:12px;height:12px;background:#fff;box-shadow:0 0 0 0 #ffffffb3;animation-name:pulsvit}
+@keyframes pulsvit{70%{box-shadow:0 0 0 10px #fff0}to{box-shadow:0 0 0 0 #fff0}}
+.jul-bar em{font-style:normal;font-weight:800;font-size:15px;padding:7px 16px;border-radius:999px;background:#fff;color:#c3272d;white-space:nowrap;transition:transform .2s}
+.jul-bar:hover em{transform:translate(3px)}
+@media(max-width:700px){.is-jul .jul-bar{font-size:15px;gap:10px;padding:12px 14px;text-align:left;justify-content:space-between}.jul-bar span{flex:1}.jul-bar span strong{display:block}.jul-bar em{font-size:14px;padding:7px 13px}}
+.is-jul .shot__card .jul-only{font-size:14px;color:#e5484d}
