@@ -377,3 +377,8 @@ button{font:inherit;color:inherit}
 .sponsor:hover .sponsor__pil{transform:translateX(3px)}
 .foot__sponsor{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:32px;color:var(--frost)}
 .foot .foot__sponsor img{height:28px;width:auto;margin:0;display:block}
+.puls{flex:none;width:9px;height:9px;border-radius:50%;background:#ff6b5b;box-shadow:0 0 0 0 #ff6b5b99;animation:puls 1.6s infinite}
+@keyframes puls{70%{box-shadow:0 0 0 9px #ff6b5b00}to{box-shadow:0 0 0 0 #ff6b5b00}}
+.kvar{display:none}
+.is-jul .kvar{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:8px 16px;border-radius:999px;background:#ff6b5b24;color:var(--vit);font-weight:700;font-size:14px}
+.is-jul .shot__card .jul-only{color:#d64535}
