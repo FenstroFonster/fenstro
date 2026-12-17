@@ -70,7 +70,8 @@
   });
 
   /* ===== Priser =====
-     Alla belopp är före RUT. För privatpersoner halverar RUT-avdraget priset. */
+     Alla belopp är ordinarie pris före RUT. Kunden betalar hälften. Resa och rengöring redovisas separat
+     på fakturan och sänker priset före RUT, så beloppen före RUT och avdraget är högsta möjliga. */
   var PRIVAT={
     ut:  {namn:'Utvändigt, en gång',          bas:500, extra:18, over:100, gang:1},
     inut:{namn:'In- och utvändigt, en gång',  bas:1000,extra:30, over:200, gang:1},
@@ -115,8 +116,8 @@
       if(ov)rows.push(['Övervåning',kr(ov)+' kr']);
       if(sp)rows.push(['Spröjs, '+s+' × '+SPROJS+' kr',kr(sp)+' kr']);
       if(disc)rows.push(['Kampanjkod −'+promo.pct+' %','−'+kr(disc)+' kr','disc']);
-      rows.push(['Före RUT'+(p.gang>1?', per gång':''),kr(gang)+' kr','tot']);
-      rows.push(['RUT-avdrag (50 %)','−'+kr(rut)+' kr','rut']);
+      rows.push(['Före RUT, högst'+(p.gang>1?', per gång':''),kr(gang)+' kr','tot']);
+      rows.push(['RUT-avdrag, högst','−'+kr(rut)+' kr','rut']);
       if(p.gang>1)rows.push(['Per år, 4 gånger efter RUT',kr(efter*4)+' kr','tot']);
       big=efter;sub=p.gang>1?'per gång efter RUT-avdrag':'efter RUT-avdrag';title=p.namn;
       state={disc:disc,kund:'Privatperson',tjanst:p.namn,pris:kr(efter)+' kr efter RUT'+(p.gang>1?' per gång ('+kr(efter*4)+' kr/år)':''),fore:kr(gang)+' kr'};

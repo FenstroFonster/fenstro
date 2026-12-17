@@ -17,7 +17,7 @@ ORTER = [
         'fil': 'fonsterputs-hollviken.html',
         'namn': 'Höllviken',
         'kort': 'Höllviken',
-        'ingress': 'Vi bor i Vellinge kommun och putsar fönster i Höllviken till fast pris. Från 250 kr efter RUT-avdrag, och resan kostar inget.',
+        'ingress': 'Vi bor i Vellinge kommun och putsar fönster i Höllviken till fast pris. Från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
             'Höllviken ligger precis vid havet, och det märks på fönstren. Salt och sand fastnar på glaset, särskilt efter blåsiga dagar, och fönstren blir grå fortare än längre in i landet.',
             'Därför brukar det vara värt att putsa utsidan tre till fyra gånger om året här. Det är precis vad vårt abonnemang Fräscha Fönster gör: vi kommer i april, juni, september och december, och du betalar 200 kr per gång efter RUT. Ingen bindningstid.',
@@ -25,14 +25,14 @@ ORTER = [
         ],
         'fragor': [
             ('Hur ofta ska man putsa fönster i Höllviken?', 'Nära havet blir fönstren smutsiga snabbare av salt och sand. Därför brukar det vara värt att putsa utsidan tre till fyra gånger om året.'),
-            ('Kostar det extra att ni kommer till Höllviken?', 'Nej. Vi tar ingen resekostnad eller startavgift. Du betalar bara priset för putsningen.'),
+            ('Kostar det extra att ni kommer till Höllviken?', 'Nej, priset är detsamma i hela området. Vi tar ingen startavgift.'),
         ],
     },
     {
         'fil': 'fonsterputs-skanor-falsterbo.html',
         'namn': 'Skanör och Falsterbo',
         'kort': 'Skanör',
-        'ingress': 'Fönsterputs i Skanör och Falsterbo till fast pris. Från 250 kr efter RUT-avdrag, utan resekostnad eller andra tillägg.',
+        'ingress': 'Fönsterputs i Skanör och Falsterbo till fast pris. Från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
             'Skanör och Falsterbo har havet på flera sidor. Vinden tar med sig salt och sand som lägger sig på glaset, så fönstren behöver putsas oftare här än på många andra ställen.',
             'Har du fönster med spröjs kostar det inget extra. Vill du att vi också tvättar spröjsen och ramarna runt glaset kostar det 10 kr per fönster. Har du kopplade fönster som går att öppna isär kan vi putsa mellan glasen också. Då tittar vi först, på bilder eller på plats, och bedömningen är gratis.',
@@ -47,7 +47,7 @@ ORTER = [
         'fil': 'fonsterputs-ljunghusen.html',
         'namn': 'Ljunghusen',
         'kort': 'Ljunghusen',
-        'ingress': 'Vi putsar fönster i Ljunghusen till fast pris. Från 250 kr efter RUT-avdrag, och vi tar ingen resekostnad.',
+        'ingress': 'Vi putsar fönster i Ljunghusen till fast pris. Från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
             'Ljunghusen ligger mellan Höllviken och Falsterbo, nära havet. Precis som i resten av Falsterbonäset blir fönstren smutsiga ganska fort av salt och sand.',
             'Har du fönster på övervåningen går det också bra. Fönster på övervåningen kostar 100 kr extra för utvändig putsning och 200 kr för in- och utvändig. Är något svårt att nå gör vi en gratis bedömning innan vi sätter pris. Ofta räcker det att du skickar bilder.',
@@ -62,29 +62,29 @@ ORTER = [
         'fil': 'fonsterputs-malmo.html',
         'namn': 'Malmö',
         'kort': 'Malmö',
-        'ingress': 'Fönsterputs i Malmö för villor, radhus och företag. Fast pris från 250 kr efter RUT-avdrag, och resan från Vellinge kostar inget.',
+        'ingress': 'Fönsterputs i Malmö för villor, radhus och företag. Fast pris från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
-            'Vi utgår från Vellinge men putsar fönster i Malmö också. Priset är detsamma som hemma i Vellinge kommun. Vi tar ingen resekostnad och ingen startavgift.',
-            'För privatpersoner gäller RUT-avdraget, så du betalar halva priset och vi sköter ansökan hos Skatteverket. Upp till 20 fönster utvändigt kostar 250 kr efter RUT och in- och utvändigt 500 kr.',
+            'Vi utgår från Vellinge men putsar fönster i Malmö också. Priset är detsamma som hemma i Vellinge kommun. Vi tar ingen startavgift.',
+            'För privatpersoner drar vi RUT-avdraget direkt på fakturan och sköter ansökan hos Skatteverket. Upp till 20 fönster utvändigt kostar 250 kr efter RUT och in- och utvändigt 500 kr.',
             'Har du en butik, ett kontor eller en restaurang putsar vi gärna där också. In- och utvändigt kostar 1 000 kr för upp till 20 fönster, ingen moms tillkommer och du får faktura. Vill du ha regelbunden putsning gör vi ett eget pris utan startavgift och utan bindningstid.',
         ],
         'fragor': [
             ('Putsar ni fönster åt företag i Malmö?', 'Ja. In- och utvändigt kostar 1 000 kr för upp till 20 fönster, ingen moms tillkommer och du får faktura. Regelbunden putsning får ett eget pris.'),
-            ('Kostar det mer att ni kommer till Malmö?', 'Nej. Priset är detsamma i hela området och vi tar ingen resekostnad.'),
+            ('Kostar det mer att ni kommer till Malmö?', 'Nej, priset är detsamma i hela området.'),
         ],
     },
     {
         'fil': 'fonsterputs-trelleborg.html',
         'namn': 'Trelleborg',
         'kort': 'Trelleborg',
-        'ingress': 'Vi putsar fönster i Trelleborg till fast pris. Från 250 kr efter RUT-avdrag, utan resekostnad.',
+        'ingress': 'Vi putsar fönster i Trelleborg till fast pris. Från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
             'Trelleborg ligger vid kusten, och fönster nära havet blir smutsiga fortare av salt och sand. Bor du nära vattnet kan det vara värt att putsa utsidan tre till fyra gånger om året.',
             'Med abonnemanget Fräscha Fönster putsar vi utsidan i april, juni, september och december för 200 kr per gång efter RUT. Vi hör av oss inför varje gång, och det finns ingen bindningstid.',
             'Vill du bara ha en putsning går det också bra. Räkna ut priset på startsidan och skicka en förfrågan. Bokningen blir inte bindande förrän vi har kommit överens om en tid.',
         ],
         'fragor': [
-            ('Vad kostar fönsterputs i Trelleborg?', 'Utvändig putsning av upp till 20 fönster kostar 250 kr efter RUT-avdrag, och in- och utvändigt kostar 500 kr. Vi tar ingen resekostnad.'),
+            ('Vad kostar fönsterputs i Trelleborg?', 'Utvändig putsning av upp till 20 fönster kostar 250 kr efter RUT-avdrag, och in- och utvändigt kostar 500 kr. Priset är detsamma som i Vellinge.'),
             ('Har ni abonnemang i Trelleborg?', 'Ja. Fräscha Fönster ger utvändig putsning fyra gånger om året för 200 kr per gång efter RUT, utan bindningstid.'),
         ],
     },
@@ -92,15 +92,15 @@ ORTER = [
         'fil': 'fonsterputs-svedala.html',
         'namn': 'Svedala',
         'kort': 'Svedala',
-        'ingress': 'Fönsterputs i Svedala till fast pris. Från 250 kr efter RUT-avdrag, och resan kostar inget.',
+        'ingress': 'Fönsterputs i Svedala till fast pris. Från 250 kr efter RUT-avdrag, samma pris som i Vellinge.',
         'text': [
             'Svedala ligger en bit från havet, så fönstren blir inte lika fort smutsiga av salt som ute vid kusten. Här räcker det ofta att putsa två gånger om året, på våren och på hösten.',
             'Vi putsar både utvändigt och in- och utvändigt. Före en invändig putsning behöver du bara ta bort saker från fönsterbrädorna så att vi kommer åt. Fönsterblecken torkar vi utan extra kostnad.',
-            'Priset är detsamma som i Vellinge kommun. Ingen resekostnad, ingen startavgift och inga tillägg på plats.',
+            'Priset är detsamma som i Vellinge kommun. Ingen startavgift och inga tillägg på plats.',
         ],
         'fragor': [
             ('Hur ofta ska man putsa fönster i Svedala?', 'En bit från havet räcker det ofta med två gånger om året, på våren och på hösten.'),
-            ('Kostar det extra att ni kommer till Svedala?', 'Nej. Vi tar ingen resekostnad eller startavgift.'),
+            ('Kostar det extra att ni kommer till Svedala?', 'Nej, priset är detsamma i hela området. Vi tar ingen startavgift.'),
         ],
     },
 ]
@@ -250,7 +250,7 @@ def sida(o):
         <li><span>Fräscha Fönster, 4 gånger om året</span><b>200 kr/gång</b></li>
         <li><span>Företag, in- och utvändigt</span><b>1 000 kr</b></li>
       </ul>
-      <p>Priserna för privatpersoner gäller efter RUT-avdrag. Ingen resekostnad och inga startavgifter. Företagspriset är utan moms och betalas mot faktura.</p>
+      <p>Priserna för privatpersoner gäller efter RUT-avdrag. Samma pris i hela området och inga startavgifter. Företagspriset är utan moms och betalas mot faktura.</p>
     </aside>
   </div>
 
