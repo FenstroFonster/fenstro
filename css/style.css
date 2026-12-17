@@ -152,6 +152,17 @@ button{font:inherit;color:inherit}
 .assess svg{flex:none}
 .assess b{display:block;font-size:17px}
 .assess span{display:block;color:var(--skiffer);font-size:15px;margin-top:2px}
+.resa{background:#fff;border:1px solid #DCE5EE;border-radius:20px;padding:26px 28px;margin-top:24px}
+.resa h3{margin:0 0 8px}
+.resa p{margin:0 0 16px;max-width:60em}
+.resa__tab{overflow-x:auto}
+.resa table{width:100%;max-width:640px;border-collapse:collapse;font-size:15px}
+.resa th,.resa td{padding:10px 0 10px 14px;border-bottom:1px solid #DCE5EE;text-align:right;font-variant-numeric:tabular-nums}
+.resa th[scope=row]{text-align:left;font-weight:500;padding-left:0}
+.resa td,.resa thead th{white-space:nowrap}
+.resa thead th{font-weight:600}
+.resa tfoot th,.resa tfoot td{border-bottom:0;font-weight:700!important}
+@media(max-width:560px){.resa{padding:20px 18px}.resa table{font-size:14px}}
 .price__note{font-size:14px;color:var(--skiffer);margin-top:28px;max-width:60em}
 .biz{background:var(--vit);border-radius:20px;border:1px solid var(--linje);overflow:hidden}
 .biz table{width:100%;border-collapse:collapse;font-size:16px}
